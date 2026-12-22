@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:11:51.906Z",
+  "generated_at": "2026-12-22T09:54:25.124Z",
   "indicator": "fire_hotspots",
   "label": "Heat index values shown here are computed from Open-Meteo model data. PAGASA — iHeatMAP, the Heat Index page, AWS readings and ENSO advisories — remains the authoritative reference for official heat index values and El Niño declarations. Values marked derived are modelled, not observed.",
   "schema": "schema/record.schema.json",
@@ -11,12 +11,8 @@
     "lon_min": 124.15,
     "lon_max": 124.62
   },
-  "count_7day": 1,
+  "count_7day": 4,
   "by_day": [
-    {
-      "date": "2026-12-15",
-      "count": 0
-    },
     {
       "date": "2026-12-16",
       "count": 1
@@ -35,10 +31,14 @@
     },
     {
       "date": "2026-12-20",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2026-12-21",
+      "count": 2
+    },
+    {
+      "date": "2026-12-22",
       "count": 0
     }
   ],
@@ -48,6 +48,45 @@
     "modis-c6.1"
   ],
   "records": [
+    {
+      "date_time": "2026-12-21T05:05:00.000Z",
+      "barangay": "Panoroganan",
+      "latitude": 8.05968,
+      "longitude": 124.61929,
+      "indicator": "fire_hotspot_detection",
+      "value": 4.64,
+      "unit": "MW",
+      "source": "NASA FIRMS (noaa-20-viirs) — satellite thermal anomaly detection, not a confirmed fire incident",
+      "responsible_office": "None — satellite detection only. BFP Iligan City / ICENRO would confirm any actual incident.",
+      "status": "reported",
+      "remarks": "Heat index values shown here are computed from Open-Meteo model data. PAGASA — iHeatMAP, the Heat Index page, AWS readings and ENSO advisories — remains the authoritative reference for official heat index values and El Niño declarations. Values marked derived are modelled, not observed. Detected by noaa-20-viirs. Confidence: nominal. Nearest reference point: Panoroganan (16.47km). This is a satellite thermal anomaly, not a confirmed fire incident."
+    },
+    {
+      "date_time": "2026-12-21T05:05:00.000Z",
+      "barangay": "Rogongon",
+      "latitude": 8.12632,
+      "longitude": 124.61171,
+      "indicator": "fire_hotspot_detection",
+      "value": 2.63,
+      "unit": "MW",
+      "source": "NASA FIRMS (noaa-20-viirs) — satellite thermal anomaly detection, not a confirmed fire incident",
+      "responsible_office": "None — satellite detection only. BFP Iligan City / ICENRO would confirm any actual incident.",
+      "status": "reported",
+      "remarks": "Heat index values shown here are computed from Open-Meteo model data. PAGASA — iHeatMAP, the Heat Index page, AWS readings and ENSO advisories — remains the authoritative reference for official heat index values and El Niño declarations. Values marked derived are modelled, not observed. Detected by noaa-20-viirs. Confidence: nominal. Nearest reference point: Rogongon (13.83km). This is a satellite thermal anomaly, not a confirmed fire incident."
+    },
+    {
+      "date_time": "2026-12-20T05:25:00.000Z",
+      "barangay": "Abuno",
+      "latitude": 8.124,
+      "longitude": 124.2827,
+      "indicator": "fire_hotspot_detection",
+      "value": 2.25,
+      "unit": "MW",
+      "source": "NASA FIRMS (noaa-20-viirs) — satellite thermal anomaly detection, not a confirmed fire incident",
+      "responsible_office": "None — satellite detection only. BFP Iligan City / ICENRO would confirm any actual incident.",
+      "status": "reported",
+      "remarks": "Heat index values shown here are computed from Open-Meteo model data. PAGASA — iHeatMAP, the Heat Index page, AWS readings and ENSO advisories — remains the authoritative reference for official heat index values and El Niño declarations. Values marked derived are modelled, not observed. Detected by noaa-20-viirs. Confidence: nominal. Nearest reference point: Abuno (7.32km). This is a satellite thermal anomaly, not a confirmed fire incident."
+    },
     {
       "date_time": "2026-12-15T17:53:00.000Z",
       "barangay": "Dalipuga",
@@ -63,6 +102,45 @@
     }
   ],
   "hotspots": [
+    {
+      "date_time": "2026-12-21T05:05:00.000Z",
+      "latitude": 8.05968,
+      "longitude": 124.61929,
+      "confidence": "nominal",
+      "frp": 4.64,
+      "satellite": "noaa-20-viirs",
+      "satellites": [
+        "noaa-20-viirs"
+      ],
+      "nearest_barangay": "Panoroganan",
+      "distance_km": 16.47
+    },
+    {
+      "date_time": "2026-12-21T05:05:00.000Z",
+      "latitude": 8.12632,
+      "longitude": 124.61171,
+      "confidence": "nominal",
+      "frp": 2.63,
+      "satellite": "noaa-20-viirs",
+      "satellites": [
+        "noaa-20-viirs"
+      ],
+      "nearest_barangay": "Rogongon",
+      "distance_km": 13.83
+    },
+    {
+      "date_time": "2026-12-20T05:25:00.000Z",
+      "latitude": 8.124,
+      "longitude": 124.2827,
+      "confidence": "nominal",
+      "frp": 2.25,
+      "satellite": "noaa-20-viirs",
+      "satellites": [
+        "noaa-20-viirs"
+      ],
+      "nearest_barangay": "Abuno",
+      "distance_km": 7.32
+    },
     {
       "date_time": "2026-12-15T17:53:00.000Z",
       "latitude": 8.33416,
