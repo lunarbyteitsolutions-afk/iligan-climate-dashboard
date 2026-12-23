@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:54:25.124Z",
+  "generated_at": "2026-12-23T09:39:40.145Z",
   "indicator": "fire_hotspots",
   "label": "Heat index values shown here are computed from Open-Meteo model data. PAGASA — iHeatMAP, the Heat Index page, AWS readings and ENSO advisories — remains the authoritative reference for official heat index values and El Niño declarations. Values marked derived are modelled, not observed.",
   "schema": "schema/record.schema.json",
@@ -13,10 +13,6 @@
   },
   "count_7day": 4,
   "by_day": [
-    {
-      "date": "2026-12-16",
-      "count": 1
-    },
     {
       "date": "2026-12-17",
       "count": 0
@@ -40,6 +36,10 @@
     {
       "date": "2026-12-22",
       "count": 0
+    },
+    {
+      "date": "2026-12-23",
+      "count": 1
     }
   ],
   "sources": [
@@ -48,6 +48,19 @@
     "modis-c6.1"
   ],
   "records": [
+    {
+      "date_time": "2026-12-22T17:24:00.000Z",
+      "barangay": "Dalipuga",
+      "latitude": 8.3323,
+      "longitude": 124.25554,
+      "indicator": "fire_hotspot_detection",
+      "value": 1.43,
+      "unit": "MW",
+      "source": "NASA FIRMS (noaa-20-viirs) — satellite thermal anomaly detection, not a confirmed fire incident",
+      "responsible_office": "None — satellite detection only. BFP Iligan City / ICENRO would confirm any actual incident.",
+      "status": "reported",
+      "remarks": "Heat index values shown here are computed from Open-Meteo model data. PAGASA — iHeatMAP, the Heat Index page, AWS readings and ENSO advisories — remains the authoritative reference for official heat index values and El Niño declarations. Values marked derived are modelled, not observed. Detected by noaa-20-viirs. Confidence: nominal. Nearest reference point: Dalipuga (2.95km). This is a satellite thermal anomaly, not a confirmed fire incident."
+    },
     {
       "date_time": "2026-12-21T05:05:00.000Z",
       "barangay": "Panoroganan",
@@ -86,22 +99,22 @@
       "responsible_office": "None — satellite detection only. BFP Iligan City / ICENRO would confirm any actual incident.",
       "status": "reported",
       "remarks": "Heat index values shown here are computed from Open-Meteo model data. PAGASA — iHeatMAP, the Heat Index page, AWS readings and ENSO advisories — remains the authoritative reference for official heat index values and El Niño declarations. Values marked derived are modelled, not observed. Detected by noaa-20-viirs. Confidence: nominal. Nearest reference point: Abuno (7.32km). This is a satellite thermal anomaly, not a confirmed fire incident."
-    },
-    {
-      "date_time": "2026-12-15T17:53:00.000Z",
-      "barangay": "Dalipuga",
-      "latitude": 8.33416,
-      "longitude": 124.25436,
-      "indicator": "fire_hotspot_detection",
-      "value": 0.87,
-      "unit": "MW",
-      "source": "NASA FIRMS (noaa-20-viirs) — satellite thermal anomaly detection, not a confirmed fire incident",
-      "responsible_office": "None — satellite detection only. BFP Iligan City / ICENRO would confirm any actual incident.",
-      "status": "reported",
-      "remarks": "Heat index values shown here are computed from Open-Meteo model data. PAGASA — iHeatMAP, the Heat Index page, AWS readings and ENSO advisories — remains the authoritative reference for official heat index values and El Niño declarations. Values marked derived are modelled, not observed. Detected by noaa-20-viirs. Confidence: nominal. Nearest reference point: Dalipuga (3.17km). This is a satellite thermal anomaly, not a confirmed fire incident."
     }
   ],
   "hotspots": [
+    {
+      "date_time": "2026-12-22T17:24:00.000Z",
+      "latitude": 8.3323,
+      "longitude": 124.25554,
+      "confidence": "nominal",
+      "frp": 1.43,
+      "satellite": "noaa-20-viirs",
+      "satellites": [
+        "noaa-20-viirs"
+      ],
+      "nearest_barangay": "Dalipuga",
+      "distance_km": 2.95
+    },
     {
       "date_time": "2026-12-21T05:05:00.000Z",
       "latitude": 8.05968,
@@ -140,19 +153,6 @@
       ],
       "nearest_barangay": "Abuno",
       "distance_km": 7.32
-    },
-    {
-      "date_time": "2026-12-15T17:53:00.000Z",
-      "latitude": 8.33416,
-      "longitude": 124.25436,
-      "confidence": "nominal",
-      "frp": 0.87,
-      "satellite": "noaa-20-viirs",
-      "satellites": [
-        "noaa-20-viirs"
-      ],
-      "nearest_barangay": "Dalipuga",
-      "distance_km": 3.17
     }
   ]
 }
