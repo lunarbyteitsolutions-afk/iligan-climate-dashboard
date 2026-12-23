@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:39:38.194Z",
+  "generated_at": "2026-12-23T14:48:40.664Z",
   "indicator": "rainfall",
   "label": "Heat index values shown here are computed from Open-Meteo model data. PAGASA — iHeatMAP, the Heat Index page, AWS readings and ENSO advisories — remains the authoritative reference for official heat index values and El Niño declarations. Values marked derived are modelled, not observed.",
   "schema": "schema/record.schema.json",
@@ -143,12 +143,12 @@
       "latitude": 8.209,
       "longitude": 124.377448,
       "indicator": "rainfall_7day_mm",
-      "value": 18.4,
+      "value": 18.5,
       "unit": "mm",
       "source": "Open-Meteo (supplementary) — PAGASA is the authoritative rainfall reference for the Philippines",
       "responsible_office": "PAGASA (authoritative); CDRRMO for local rain gauges",
       "status": "derived",
-      "remarks": "Heat index values shown here are computed from Open-Meteo model data. PAGASA — iHeatMAP, the Heat Index page, AWS readings and ENSO advisories — remains the authoritative reference for official heat index values and El Niño declarations. Values marked derived are modelled, not observed. 7-day accumulated rainfall (today + previous 6 days). Dry day = under 1.0mm. Today: 1.4mm. Dry days in this window: 0 of 7. Consecutive dry days (through today): 0."
+      "remarks": "Heat index values shown here are computed from Open-Meteo model data. PAGASA — iHeatMAP, the Heat Index page, AWS readings and ENSO advisories — remains the authoritative reference for official heat index values and El Niño declarations. Values marked derived are modelled, not observed. 7-day accumulated rainfall (today + previous 6 days). Dry day = under 1.0mm. Today: 1.5mm. Dry days in this window: 0 of 7. Consecutive dry days (through today): 0."
     },
     {
       "date_time": "2026-12-22T16:00:00.000Z",
@@ -195,12 +195,12 @@
       "latitude": 8.157388,
       "longitude": 124.386706,
       "indicator": "rainfall_7day_mm",
-      "value": 18.4,
+      "value": 18.5,
       "unit": "mm",
       "source": "Open-Meteo (supplementary) — PAGASA is the authoritative rainfall reference for the Philippines",
       "responsible_office": "PAGASA (authoritative); CDRRMO for local rain gauges",
       "status": "derived",
-      "remarks": "Heat index values shown here are computed from Open-Meteo model data. PAGASA — iHeatMAP, the Heat Index page, AWS readings and ENSO advisories — remains the authoritative reference for official heat index values and El Niño declarations. Values marked derived are modelled, not observed. 7-day accumulated rainfall (today + previous 6 days). Dry day = under 1.0mm. Today: 1.4mm. Dry days in this window: 0 of 7. Consecutive dry days (through today): 0."
+      "remarks": "Heat index values shown here are computed from Open-Meteo model data. PAGASA — iHeatMAP, the Heat Index page, AWS readings and ENSO advisories — remains the authoritative reference for official heat index values and El Niño declarations. Values marked derived are modelled, not observed. 7-day accumulated rainfall (today + previous 6 days). Dry day = under 1.0mm. Today: 1.5mm. Dry days in this window: 0 of 7. Consecutive dry days (through today): 0."
     },
     {
       "date_time": "2026-12-22T16:00:00.000Z",
@@ -260,12 +260,12 @@
       "latitude": 8.296761,
       "longitude": 124.379313,
       "indicator": "rainfall_7day_mm",
-      "value": 15.4,
+      "value": 15.2,
       "unit": "mm",
       "source": "Open-Meteo (supplementary) — PAGASA is the authoritative rainfall reference for the Philippines",
       "responsible_office": "PAGASA (authoritative); CDRRMO for local rain gauges",
       "status": "derived",
-      "remarks": "Heat index values shown here are computed from Open-Meteo model data. PAGASA — iHeatMAP, the Heat Index page, AWS readings and ENSO advisories — remains the authoritative reference for official heat index values and El Niño declarations. Values marked derived are modelled, not observed. 7-day accumulated rainfall (today + previous 6 days). Dry day = under 1.0mm. Today: 1.4mm. Dry days in this window: 0 of 7. Consecutive dry days (through today): 0."
+      "remarks": "Heat index values shown here are computed from Open-Meteo model data. PAGASA — iHeatMAP, the Heat Index page, AWS readings and ENSO advisories — remains the authoritative reference for official heat index values and El Niño declarations. Values marked derived are modelled, not observed. 7-day accumulated rainfall (today + previous 6 days). Dry day = under 1.0mm. Today: 1.2mm. Dry days in this window: 0 of 7. Consecutive dry days (through today): 0."
     },
     {
       "date_time": "2026-12-22T16:00:00.000Z",
@@ -351,12 +351,12 @@
       "latitude": 8.147127,
       "longitude": 124.487814,
       "indicator": "rainfall_7day_mm",
-      "value": 5.1,
+      "value": 4.9,
       "unit": "mm",
       "source": "Open-Meteo (supplementary) — PAGASA is the authoritative rainfall reference for the Philippines",
       "responsible_office": "PAGASA (authoritative); CDRRMO for local rain gauges",
       "status": "derived",
-      "remarks": "Heat index values shown here are computed from Open-Meteo model data. PAGASA — iHeatMAP, the Heat Index page, AWS readings and ENSO advisories — remains the authoritative reference for official heat index values and El Niño declarations. Values marked derived are modelled, not observed. 7-day accumulated rainfall (today + previous 6 days). Dry day = under 1.0mm. Today: 0.2mm. Dry days in this window: 5 of 7. Consecutive dry days (through today): 2."
+      "remarks": "Heat index values shown here are computed from Open-Meteo model data. PAGASA — iHeatMAP, the Heat Index page, AWS readings and ENSO advisories — remains the authoritative reference for official heat index values and El Niño declarations. Values marked derived are modelled, not observed. 7-day accumulated rainfall (today + previous 6 days). Dry day = under 1.0mm. Today: 0mm. Dry days in this window: 5 of 7. Consecutive dry days (through today): 2."
     },
     {
       "date_time": "2026-12-22T16:00:00.000Z",
@@ -816,7 +816,7 @@
         {
           "date": "2026-12-23",
           "precipitation_mm": 1.6,
-          "precipitation_hours": 7,
+          "precipitation_hours": 6,
           "is_dry": false
         }
       ]
@@ -876,7 +876,7 @@
         {
           "date": "2026-12-23",
           "precipitation_mm": 1.6,
-          "precipitation_hours": 7,
+          "precipitation_hours": 6,
           "is_dry": false
         }
       ]
@@ -1116,7 +1116,7 @@
         {
           "date": "2026-12-23",
           "precipitation_mm": 1.6,
-          "precipitation_hours": 7,
+          "precipitation_hours": 6,
           "is_dry": false
         }
       ]
@@ -1185,8 +1185,8 @@
       "name": "Dulag",
       "latitude": 8.209,
       "longitude": 124.377448,
-      "rainfall_today_mm": 1.4,
-      "rainfall_7day_mm": 18.4,
+      "rainfall_today_mm": 1.5,
+      "rainfall_7day_mm": 18.5,
       "dry_days_7": 0,
       "consecutive_dry_days": 0,
       "window_days": 7,
@@ -1235,8 +1235,8 @@
         },
         {
           "date": "2026-12-23",
-          "precipitation_mm": 1.4,
-          "precipitation_hours": 6,
+          "precipitation_mm": 1.5,
+          "precipitation_hours": 5,
           "is_dry": false
         }
       ]
@@ -1416,7 +1416,7 @@
         {
           "date": "2026-12-23",
           "precipitation_mm": 1.6,
-          "precipitation_hours": 7,
+          "precipitation_hours": 6,
           "is_dry": false
         }
       ]
@@ -1425,8 +1425,8 @@
       "name": "Kalilangan",
       "latitude": 8.157388,
       "longitude": 124.386706,
-      "rainfall_today_mm": 1.4,
-      "rainfall_7day_mm": 18.4,
+      "rainfall_today_mm": 1.5,
+      "rainfall_7day_mm": 18.5,
       "dry_days_7": 0,
       "consecutive_dry_days": 0,
       "window_days": 7,
@@ -1475,8 +1475,8 @@
         },
         {
           "date": "2026-12-23",
-          "precipitation_mm": 1.4,
-          "precipitation_hours": 6,
+          "precipitation_mm": 1.5,
+          "precipitation_hours": 5,
           "is_dry": false
         }
       ]
@@ -1536,7 +1536,7 @@
         {
           "date": "2026-12-23",
           "precipitation_mm": 1.6,
-          "precipitation_hours": 7,
+          "precipitation_hours": 6,
           "is_dry": false
         }
       ]
@@ -1596,7 +1596,7 @@
         {
           "date": "2026-12-23",
           "precipitation_mm": 1.6,
-          "precipitation_hours": 7,
+          "precipitation_hours": 6,
           "is_dry": false
         }
       ]
@@ -1725,8 +1725,8 @@
       "name": "Mainit",
       "latitude": 8.296761,
       "longitude": 124.379313,
-      "rainfall_today_mm": 1.4,
-      "rainfall_7day_mm": 15.4,
+      "rainfall_today_mm": 1.2,
+      "rainfall_7day_mm": 15.2,
       "dry_days_7": 0,
       "consecutive_dry_days": 0,
       "window_days": 7,
@@ -1775,8 +1775,8 @@
         },
         {
           "date": "2026-12-23",
-          "precipitation_mm": 1.4,
-          "precipitation_hours": 5,
+          "precipitation_mm": 1.2,
+          "precipitation_hours": 4,
           "is_dry": false
         }
       ]
@@ -1836,7 +1836,7 @@
         {
           "date": "2026-12-23",
           "precipitation_mm": 1.6,
-          "precipitation_hours": 7,
+          "precipitation_hours": 6,
           "is_dry": false
         }
       ]
@@ -2145,8 +2145,8 @@
       "name": "Rogongon",
       "latitude": 8.147127,
       "longitude": 124.487814,
-      "rainfall_today_mm": 0.2,
-      "rainfall_7day_mm": 5.1,
+      "rainfall_today_mm": 0,
+      "rainfall_7day_mm": 4.9,
       "dry_days_7": 5,
       "consecutive_dry_days": 2,
       "window_days": 7,
@@ -2195,8 +2195,8 @@
         },
         {
           "date": "2026-12-23",
-          "precipitation_mm": 0.2,
-          "precipitation_hours": 1,
+          "precipitation_mm": 0,
+          "precipitation_hours": 0,
           "is_dry": true
         }
       ]
