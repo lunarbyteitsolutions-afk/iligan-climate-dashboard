@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:32:35.649Z",
+  "generated_at": "2026-12-30T10:24:19.721Z",
   "indicator": "fire_hotspots",
   "label": "Heat index values shown here are computed from Open-Meteo model data. PAGASA — iHeatMAP, the Heat Index page, AWS readings and ENSO advisories — remains the authoritative reference for official heat index values and El Niño declarations. Values marked derived are modelled, not observed.",
   "schema": "schema/record.schema.json",
@@ -11,12 +11,8 @@
     "lon_min": 124.15,
     "lon_max": 124.62
   },
-  "count_7day": 2,
+  "count_7day": 1,
   "by_day": [
-    {
-      "date": "2026-12-23",
-      "count": 1
-    },
     {
       "date": "2026-12-24",
       "count": 0
@@ -40,6 +36,10 @@
     {
       "date": "2026-12-29",
       "count": 0
+    },
+    {
+      "date": "2026-12-30",
+      "count": 0
     }
   ],
   "sources": [
@@ -60,19 +60,6 @@
       "responsible_office": "None — satellite detection only. BFP Iligan City / ICENRO would confirm any actual incident.",
       "status": "reported",
       "remarks": "Heat index values shown here are computed from Open-Meteo model data. PAGASA — iHeatMAP, the Heat Index page, AWS readings and ENSO advisories — remains the authoritative reference for official heat index values and El Niño declarations. Values marked derived are modelled, not observed. Detected by noaa-20-viirs. Confidence: nominal. Nearest reference point: Dalipuga (3.02km). This is a satellite thermal anomaly, not a confirmed fire incident."
-    },
-    {
-      "date_time": "2026-12-22T17:24:00.000Z",
-      "barangay": "Dalipuga",
-      "latitude": 8.3323,
-      "longitude": 124.25554,
-      "indicator": "fire_hotspot_detection",
-      "value": 1.43,
-      "unit": "MW",
-      "source": "NASA FIRMS (noaa-20-viirs) — satellite thermal anomaly detection, not a confirmed fire incident",
-      "responsible_office": "None — satellite detection only. BFP Iligan City / ICENRO would confirm any actual incident.",
-      "status": "reported",
-      "remarks": "Heat index values shown here are computed from Open-Meteo model data. PAGASA — iHeatMAP, the Heat Index page, AWS readings and ENSO advisories — remains the authoritative reference for official heat index values and El Niño declarations. Values marked derived are modelled, not observed. Detected by noaa-20-viirs. Confidence: nominal. Nearest reference point: Dalipuga (2.95km). This is a satellite thermal anomaly, not a confirmed fire incident."
     }
   ],
   "hotspots": [
@@ -88,19 +75,6 @@
       ],
       "nearest_barangay": "Dalipuga",
       "distance_km": 3.02
-    },
-    {
-      "date_time": "2026-12-22T17:24:00.000Z",
-      "latitude": 8.3323,
-      "longitude": 124.25554,
-      "confidence": "nominal",
-      "frp": 1.43,
-      "satellite": "noaa-20-viirs",
-      "satellites": [
-        "noaa-20-viirs"
-      ],
-      "nearest_barangay": "Dalipuga",
-      "distance_km": 2.95
     }
   ]
 }
